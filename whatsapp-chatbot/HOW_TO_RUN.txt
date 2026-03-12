@@ -1,0 +1,47 @@
+═══════════════════════════════════════════════════════════════
+WHATSAPP AUTO REPLY CHATBOT - HOW TO RUN
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Open Command Prompt / Terminal
+----------------------------------------
+Open a new terminal window in your project folder
+
+STEP 2: Navigate to the folder
+----------------------------------------
+Type: cd whatsapp-chatbot
+
+STEP 3: Install Dependencies
+----------------------------------------
+Type: npm install
+
+STEP 4: Start the Chatbot
+----------------------------------------
+Type: npm start
+
+═══════════════════════════════════════════════════════════════
+CREDENTIALS ALREADY CONFIGURED:
+═══════════════════════════════════════════════════════════════
+- Phone Number ID: 1009369798926449
+- Access Token: (configured in .env file)
+- Verify Token: my_whatsapp_verify_token_2024
+
+═══════════════════════════════════════════════════════════════
+AUTO REPLY MESSAGES:
+═══════════════════════════════════════════════════════════════
+User types: hi / hello / hey
+Bot replies: "Hello 👋 Welcome to our service. How can we help you?"
+
+User types: price / cost / pricing
+Bot replies: "Our product price is ₹500."
+
+User types: support / help
+Bot replies: "Our support team will contact you shortly."
+
+User types: anything else
+Bot replies: "Please type: hi / price / support."
+
+═══════════════════════════════════════════════════════════════
+Server will start on: http://localhost:3000
+═══════════════════════════════════════════════════════════════
+</parameter>
+</create_file>
